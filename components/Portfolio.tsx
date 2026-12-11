@@ -402,7 +402,7 @@ function JourneyPanel() {
     {
       ...experience[0],
       summary:
-        "Leading end-to-end development for Finn’s digital platform, building scalable systems and delightful user experiences that drive real impact.",
+        "Leading end-to-end development for AllGasNoBrake’s digital platform, building scalable systems and delightful user experiences that drive real impact.",
       points: [
         "Improved website performance with ~40% faster load times through advanced optimization and code splitting.",
         "Built and maintained 20+ shared components used across multiple products for design consistency and speed.",

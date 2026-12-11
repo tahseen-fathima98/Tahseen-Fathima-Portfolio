@@ -13,7 +13,7 @@ interface Experience {
 const experiences: Experience[] = [
   {
     title: "Frontend Developer — Founding Team",
-    company: "FinnAI",
+    company: "AllGasNoBrake",
     duration: "Dec 2024 – Present",
     location: "Remote",
     description:
@@ -76,7 +76,7 @@ const ExperienceSection = () => {
         <h2 className={styles.sectionTitle}>Experience</h2>
         <div className={styles.experienceIntro}>
           <p className={styles.description}>
-            Currently working as a Frontend Developer at FinnAI (since Dec 2024), contributing to both product UI and internal tooling.
+            Currently working as a Frontend Developer at AllGasNoBrake (since Dec 2024), contributing to both product UI and internal tooling.
           </p>
         </div>
         <div className={styles.timeline}>

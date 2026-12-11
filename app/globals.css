@@ -2033,7 +2033,6 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
   .journey-side { display: none; }
   .experience-detail { height: 300px; }
   .projects-grid { grid-template-columns: repeat(3,1fr); }
-  .projects-grid .project:nth-child(4) { display: none; }
 }
 
 @media (max-width: 740px) {
@@ -3451,8 +3450,8 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .site .projects-grid .project:nth-child(4) {
-    display: none;
+  .site .projects-grid .project:last-child {
+    grid-column: auto;
   }
 }
 
