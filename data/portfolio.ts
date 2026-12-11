@@ -49,20 +49,20 @@ export const capabilities = [
 
 export const experience = [
   {
-    company: "Finn",
+    company: "AllGasNoBrake",
     role: "Frontend Developer & Full-Stack Project Owner",
     period: "Dec 2024 — Present",
     place: "Remote · Working with an international product team",
     points: [
-      "Work across two distinct products: Finn's official AI hiring platform and the internal Pillar Bridge Solutions platform.",
-      "For hirefinn.ai, own frontend delivery across responsive product experiences, scalable component architecture and API-connected workflows.",
+      "Work across two distinct products: AllGasNoBrake's official AI hiring platform and the internal Pillar Bridge Solutions platform.",
+      "For allgasnobrake.ai, own frontend delivery across responsive product experiences, scalable component architecture and API-connected workflows.",
       "For Pillar Bridge Solutions, independently own product design, frontend, backend, database integration and deployment.",
       "Improved web performance by approximately 40% through lazy loading, code splitting and image optimisation.",
       "Built and maintained a shared design system containing 20+ reusable components.",
     ],
     projects: [
       {
-        name: "Finn — AI Voice Agent for Enterprises",
+        name: "AllGasNoBrake — AI Voice Agent for Enterprises",
         responsibility: "Frontend Developer",
         description:
           "Building responsive product interfaces and reusable frontend systems for an AI-powered voice agent platform for enterprises, collaborating with backend and AI teams to connect production workflows.",
@@ -73,7 +73,7 @@ export const experience = [
           "REST API integration",
           "Performance optimisation",
         ],
-        link: "https://hirefinn.ai",
+        link: "https://allgasnobrake.ai",
       },
       {
         name: "Pillar Bridge Solutions",
@@ -160,11 +160,11 @@ export const experience = [
 export const projects = [
   {
     number: "01",
-    title: "Finn",
+    title: "AllGasNoBrake",
     type: "AI voice agent for enterprises",
     copy: "Frontend delivery for a responsive AI voice agent, reusable systems and production API-connected workflows.",
     stack: ["Next.js", "TypeScript", "Design system"],
-    live: "https://hirefinn.ai",
+    live: "https://allgasnobrake.ai",
     code: "https://github.com/tahseen-fathima98",
     tone: "cyan",
   },
@@ -180,6 +180,26 @@ export const projects = [
   },
   {
     number: "03",
+    title: "SumQuill Desk",
+    type: "AI maths tutor · web & Android",
+    copy: "AI voice maths tutor with lessons, practice, calculator and graphing in 20 languages, on the web and native Android.",
+    stack: ["React", "Node.js", "Kotlin", "Compose"],
+    live: "https://www.sumquilldesk.study",
+    code: "https://github.com/tahseen-fathima98",
+    tone: "amber",
+  },
+  {
+    number: "04",
+    title: "Resumyth",
+    type: "AI resume builder",
+    copy: "Resume builder with PDF/DOCX import, ATS scoring, AI writing help, a freeform design canvas and exact PDF export.",
+    stack: ["Next.js", "TypeScript", "OpenAI"],
+    live: "https://github.com/tahseen-fathima98/smart-resume",
+    code: "https://github.com/tahseen-fathima98/smart-resume",
+    tone: "violet",
+  },
+  {
+    number: "05",
     title: "Weather Watch",
     type: "Real-time weather dashboard",
     copy: "Dynamic weather data, location search, interactive forecasts and responsive information design.",
@@ -189,7 +209,7 @@ export const projects = [
     tone: "amber",
   },
   {
-    number: "04",
+    number: "06",
     title: "Other Work",
     type: "Experiments & client products",
     copy: "A collection of private client applications, automations, integrations and interface experiments.",
