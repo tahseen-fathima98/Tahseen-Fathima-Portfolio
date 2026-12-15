@@ -54,7 +54,7 @@ export const experience = [
     period: "Dec 2024 — Present",
     place: "Remote · Working with an international product team",
     points: [
-      "Work across two distinct products: AllGasNoBrake's official AI hiring platform and the internal Pillar Bridge Solutions platform.",
+      "Work across two distinct products: AllGasNoBrake's (formerly Finn) official AI hiring platform and the internal Pillar Bridge Solutions platform.",
       "For allgasnobrake.ai, own frontend delivery across responsive product experiences, scalable component architecture and API-connected workflows.",
       "For Pillar Bridge Solutions, independently own product design, frontend, backend, database integration and deployment.",
       "Improved web performance by approximately 40% through lazy loading, code splitting and image optimisation.",
@@ -194,7 +194,7 @@ export const projects = [
     type: "AI resume builder",
     copy: "Resume builder with PDF/DOCX import, ATS scoring, AI writing help, a freeform design canvas and exact PDF export.",
     stack: ["Next.js", "TypeScript", "OpenAI"],
-    live: "https://github.com/tahseen-fathima98/smart-resume",
+    live: "https://resumyth.vercel.app/",
     code: "https://github.com/tahseen-fathima98/smart-resume",
     tone: "violet",
   },
