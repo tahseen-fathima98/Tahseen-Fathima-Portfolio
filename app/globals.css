@@ -3172,6 +3172,9 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 
 .site .capabilities-console .capability-list {
   grid-template-columns: repeat(5, minmax(0, 1fr));
+  /* Cancels the legacy two-row grid on short laptop screens, which left an empty row under the cards. */
+  grid-template-rows: none;
+  grid-auto-rows: auto;
   gap: 12px;
 }
 
@@ -3193,13 +3196,13 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 
 .site .capabilities-console .capability h3 {
   margin: 3px 0 8px;
-  font-size: clamp(12px, .78vw, 14px);
+  font-size: clamp(12.5px, .78vw, 14px);
   line-height: 1.3;
 }
 
 .site .capabilities-console .capability p {
   margin: 0 0 12px;
-  font-size: clamp(10px, .63vw, 12px);
+  font-size: clamp(11.5px, .63vw, 12px);
   line-height: 1.5;
 }
 
@@ -3207,6 +3210,12 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 .site .tags span {
   padding: 6px 8px;
   font-size: clamp(7px, .48vw, 9px);
+}
+
+@media (min-width: 741px) {
+  .site .capabilities-console .capability__tags span {
+    font-size: clamp(8.5px, .48vw, 9px);
+  }
 }
 
 .site .journey-layout {
@@ -3435,15 +3444,38 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
   }
 
   .site .capabilities-console .capability p {
-    font-size: 10px;
+    font-size: 11px;
+  }
+
+  .site .capabilities-console .capability__body {
+    min-width: 0;
+  }
+
+  .site .capabilities-console .capability h3 {
+    font-size: 11.5px;
+    letter-spacing: .04em;
   }
 
   .site .journey-layout {
     grid-template-columns: .72fr 1.28fr;
   }
 
+  /* Stats and technologies sit in a full-width row under the two columns. */
   .site .journey-side {
-    display: none;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    min-height: 0;
+  }
+
+  .site .journey-side .metrics {
+    grid-column: auto;
+  }
+
+  .site .metric {
+    min-height: 104px;
+    padding: 16px;
   }
 
   .site .projects-grid {
@@ -3452,6 +3484,17 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 
   .site .projects-grid .project:last-child {
     grid-column: auto;
+  }
+}
+
+/* Narrow tablets: five columns are too tight to fit the headings, so use rows of three (like Selected work). */
+@media (min-width: 741px) and (max-width: 980px) {
+  .site .capabilities-console .capability-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .site .capabilities-console .capability {
+    min-height: 0;
   }
 }
 
@@ -3588,20 +3631,67 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 
   .site .capabilities-console .capability h3 {
     font-size: 12px;
+    letter-spacing: .04em;
   }
 
   .site .journey-layout {
     display: block;
   }
 
-  .site .timeline button {
-    min-height: 104px;
+  /* Roles stack so none of them run off the edge of the panel. */
+  .site .timeline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-bottom: 4px;
+    overflow: visible;
   }
 
-  .site .experience-detail,
-  .site .journey-side,
-  .site .journey-explore {
-    display: none;
+  .site .timeline button {
+    min-width: 0;
+    min-height: 68px;
+    padding: 12px 16px;
+  }
+
+  .site .timeline .journey-explore {
+    display: flex;
+    grid-column: 1 / -1;
+    width: 100% !important;
+    margin: 0;
+  }
+
+  .site .experience-detail {
+    display: block;
+    min-height: 0;
+    padding: 20px 16px;
+    overflow: visible;
+  }
+
+  .site .journey-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    min-height: 0;
+    margin-top: 10px;
+  }
+
+  .site .journey-side .metrics {
+    grid-column: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 0;
+  }
+
+  .site .metric {
+    min-width: 0;
+    padding: 14px;
+  }
+
+  .site .metric__head {
+    gap: 8px;
+  }
+
+  .site .experience-detail__head > div {
+    min-width: 0;
   }
 
   .site .projects-grid {
@@ -3620,6 +3710,18 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
 
   .site .project h2 {
     font-size: 20px;
+  }
+
+  .site .project__links {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .site .project__links a,
+  .site .project__links a:nth-child(2) {
+    display: flex;
+    min-height: 36px;
   }
 
   .site .connect-grid {
@@ -3642,5 +3744,51 @@ footer { width: min(90%, 1480px); margin-inline: auto; }
   .site .contact-form input,
   .site .contact-form textarea {
     font-size: 16px;
+  }
+}
+
+@media (min-width: 560px) and (max-width: 740px) {
+  .site .timeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .site .capabilities-console .capability {
+    grid-template-columns: 34px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: start;
+  }
+
+  .site .capabilities-console .capability__tags {
+    grid-column: 2;
+  }
+
+  .site .metric--openai strong {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .site .metric__icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .site .experience-detail__head {
+    gap: 10px;
+  }
+
+  .site .experience-detail h2 {
+    font-size: 24px;
+  }
+
+  .site .growth-chart {
+    width: 64px;
+    height: 32px;
+  }
+
+  .site .technology-ribbon > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

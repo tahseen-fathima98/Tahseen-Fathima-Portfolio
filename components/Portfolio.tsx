@@ -402,7 +402,7 @@ function JourneyPanel() {
     {
       ...experience[0],
       summary:
-        "Leading end-to-end development for AllGasNoBrake’s digital platform, building scalable systems and delightful user experiences that drive real impact.",
+        "Leading end-to-end development for AllGasNoBrake’s (formerly Finn) digital platform, building scalable systems and delightful user experiences that drive real impact.",
       points: [
         "Improved website performance with ~40% faster load times through advanced optimization and code splitting.",
         "Built and maintained 20+ shared components used across multiple products for design consistency and speed.",
@@ -931,7 +931,30 @@ export default function Portfolio() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
+  const goToContact = () => {
+    setActive("connect");
+    setMenuOpen(false);
+    const scrollToConnect = () =>
+      document
+        .getElementById("chapter-connect")
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const timers = [
+      window.setTimeout(scrollToConnect, 120),
+      // Opening and closing panels changes the page height, so settle on the
+      // final position once that animation has finished.
+      window.setTimeout(scrollToConnect, 750),
+    ];
+    // Never pull the page back if the visitor starts scrolling themselves.
+    const cancel = () => timers.forEach((timer) => window.clearTimeout(timer));
+    window.addEventListener("wheel", cancel, { once: true, passive: true });
+    window.addEventListener("touchmove", cancel, { once: true, passive: true });
+  };
+
   const openChapter = (id: ChapterId, forceOpen = false) => {
+    if (forceOpen && id === "connect") {
+      goToContact();
+      return;
+    }
     const shouldClose = !forceOpen && active === id;
     setActive(shouldClose ? null : id);
     setMenuOpen(false);
@@ -990,7 +1013,7 @@ export default function Portfolio() {
             <MagneticButton
               href="#chapter-connect"
               className="contact"
-              onClick={() => openChapter("connect", true)}
+              onClick={goToContact}
             >
               Contact me <ArrowUpRight />
             </MagneticButton>
