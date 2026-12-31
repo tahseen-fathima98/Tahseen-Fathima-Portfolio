@@ -49,20 +49,20 @@ export const capabilities = [
 
 export const experience = [
   {
-    company: "AllGasNoBrake",
+    company: "AllGas (formerly Finn)",
     role: "Frontend Developer & Full-Stack Project Owner",
     period: "Dec 2024 — Present",
     place: "Remote · Working with an international product team",
     points: [
-      "Work across two distinct products: AllGasNoBrake's (formerly Finn) official AI hiring platform and the internal Pillar Bridge Solutions platform.",
-      "For allgasnobrake.ai, own frontend delivery across responsive product experiences, scalable component architecture and API-connected workflows.",
+      "Work across two distinct products: the company's official AI hiring platform and the internal Pillar Bridge Solutions platform.",
+      "For the AllGas platform, own frontend delivery across responsive product experiences, scalable component architecture and API-connected workflows.",
       "For Pillar Bridge Solutions, independently own product design, frontend, backend, database integration and deployment.",
       "Improved web performance by approximately 40% through lazy loading, code splitting and image optimisation.",
       "Built and maintained a shared design system containing 20+ reusable components.",
     ],
     projects: [
       {
-        name: "AllGasNoBrake — AI Voice Agent for Enterprises",
+        name: "AllGas — AI Voice Agent for Enterprises",
         responsibility: "Frontend Developer",
         description:
           "Building responsive product interfaces and reusable frontend systems for an AI-powered voice agent platform for enterprises, collaborating with backend and AI teams to connect production workflows.",
@@ -160,7 +160,7 @@ export const experience = [
 export const projects = [
   {
     number: "01",
-    title: "AllGasNoBrake",
+    title: "AllGas",
     type: "AI voice agent for enterprises",
     copy: "Frontend delivery for a responsive AI voice agent, reusable systems and production API-connected workflows.",
     stack: ["Next.js", "TypeScript", "Design system"],
