@@ -73,7 +73,7 @@ export const experience = [
           "REST API integration",
           "Performance optimisation",
         ],
-        link: "https://allgasnobrake.ai",
+        link: "https://allgas.ai",
       },
       {
         name: "Pillar Bridge Solutions",
@@ -164,7 +164,7 @@ export const projects = [
     type: "AI voice agent for enterprises",
     copy: "Frontend delivery for a responsive AI voice agent, reusable systems and production API-connected workflows.",
     stack: ["Next.js", "TypeScript", "Design system"],
-    live: "https://allgasnobrake.ai",
+    live: "https://allgas.ai",
     code: "https://github.com/tahseen-fathima98",
     tone: "cyan",
   },
